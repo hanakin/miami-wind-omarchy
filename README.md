@@ -54,7 +54,9 @@ The Miami Wind logo and system info screen.
 
 ### Icons (Miami Wind)
 
-Matching app and dock icons in Miami Wind colors, forked from Omarchy's Papercraft icons: [omarchy-miami-wind-icons](https://github.com/hanakin/omarchy-miami-wind-icons).
+Recommended, not required. Matching app and dock icons in Miami Wind colors, forked from Omarchy's Papercraft icons: [omarchy-miami-wind-icons](https://github.com/hanakin/omarchy-miami-wind-icons).
+
+The theme already colors Omarchy's own Papercraft icons pink and cyan. A theme can only set one color per part of an icon, though, and Papercraft doesn't use those parts the same way in every icon, so some come out mostly cyan or with mixed-up colors. The Miami Wind icons fix that: every icon was set up by hand, so pink is always the main color and cyan the accent. A theme can't ship icons, so they're a separate install.
 
 Copy, paste, press Enter:
 
@@ -62,7 +64,7 @@ Copy, paste, press Enter:
 omarchy icons install https://github.com/hanakin/omarchy-miami-wind-icons
 ```
 
-This switches to the new icons by itself. To switch back, run:
+This switches to the new icons by itself. To switch back to Omarchy's icons (still in the theme's pink and cyan), run:
 
 ```bash
 omarchy icons set papercraft
